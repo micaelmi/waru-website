@@ -14,7 +14,6 @@ export function MyCarousel({
 }) {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [fade, setFade] = useState(false);
-  const dots = carouselImages.length;
 
   useEffect(() => {
     const changeImage = () => {
@@ -39,7 +38,7 @@ export function MyCarousel({
   return (
     <div
       className={cn(
-        "relative w-screen flex items-center justify-center overflow-hidden bg-zinc-900",
+        "relative w-full flex items-center justify-center overflow-hidden bg-zinc-900",
         className
       )}
     >

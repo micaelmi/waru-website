@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export function Menu() {
   return (
-    <header className="fixed w-screen z-10">
+    <header className="absolute w-full z-10">
       <div className="max-w-7xl mx-auto mt-4 flex justify-between items-center">
         <div className="">
           <Image

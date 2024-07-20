@@ -75,6 +75,7 @@ const config = {
       },
       fontFamily: {
         sans: ["var(--font-sans)", ...fontFamily.sans],
+        cursive: ["var(--font-cursive)", ...fontFamily.sans],
       },
     },
   },

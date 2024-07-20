@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
-import { Inter as FontSans } from "next/font/google";
+import { Inter as FontSans, Corinthia as Cursive } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 
 const fontSans = FontSans({
   subsets: ["latin"],
   variable: "--font-sans",
+});
+const cursive = Cursive({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-cursive",
 });
 
 export const metadata: Metadata = {
@@ -23,6 +28,7 @@ export default function RootLayout({
       <body
         className={cn(
           "min-h-screen bg-background font-sans antialiased",
+          cursive.variable,
           fontSans.variable
         )}
       >
