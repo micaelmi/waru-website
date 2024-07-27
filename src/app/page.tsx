@@ -1,3 +1,4 @@
+import { BackToTop } from "@/components/back-to-top";
 import { Menu } from "@/components/menu";
 import { MyCarousel } from "@/components/my-carousel";
 import { Button } from "@/components/ui/button";
@@ -6,6 +7,11 @@ import Image from "next/image";
 
 export default function Home() {
   const carouselImages = ["bg-home-1.png", "bg-home-2.png", "bg-home-3.png"];
+  const carouselMobileImages = [
+    "bg-home-1-mobile.png",
+    "bg-home-2-mobile.png",
+    "bg-home-3-mobile.png",
+  ];
   const domeImages = ["dome-1.png"];
 
   return (
@@ -14,10 +20,16 @@ export default function Home() {
       <MyCarousel
         carouselImages={carouselImages}
         darker={true}
-        className="max-h-[90vh]"
+        className="max-h-[90vh] hidden md:flex"
       />
 
-      <div className="py-20 flex gap-14 justify-center items-start">
+      <MyCarousel
+        carouselImages={carouselMobileImages}
+        darker={true}
+        className="max-h-[90vh] md:hidden"
+      />
+
+      <div className="py-20 flex flex-col gap-14 justify-center items-center px-4 lg:flex-row lg:items-start">
         <Image
           src="/colored-full-logo.svg"
           alt="Logo Waru Piracaia"
@@ -25,8 +37,8 @@ export default function Home() {
           height={246}
           priority={true}
         />
-        <div className="max-w-[478px] space-y-8">
-          <h1 className="max-w-sm font-light text-3xl text-red-800">
+        <div className="max-w-[90%] mx-[5%] lg:max-w-[478px] space-y-8">
+          <h1 className="font-light text-3xl text-red-800 lg:max-w-sm">
             Descubra um Refúgio de Tranquilidade e Conexão com a Natureza
           </h1>
           <p className="font-medium text-zinc-600 text-lg">
@@ -44,12 +56,12 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="flex justify-center gap-8 bg-gray-600 rounded-3xl p-14 max-w-screen-xl mx-auto">
+      <div className="flex flex-col justify-center items-center gap-8 bg-gray-600 rounded-3xl p-14 mx-4 lg:flex-row max-w-screen-xl xl:mx-auto">
         <MyCarousel
           carouselImages={domeImages}
           className="rounded-3xl bg-transparent max-w-xl"
         />
-        <div className="space-y-8 max-w-[430px]">
+        <div className="space-y-8 max-w-[550px] lg:max-w-[430px]">
           <h2 className="max-w-sm font-light text-3xl text-zinc-50">
             Domos Geodésicos
           </h2>
@@ -68,7 +80,7 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="py-20 flex flex-col gap-10 justify-center items-center text-gray-600">
+      <div className="py-20 flex flex-col gap-10 justify-center items-center text-gray-600 mx-4">
         <h3 className="text-6xl font-cursive">Depoimentos</h3>
         <div className="flex flex-col items-center">
           <p className="font-bold">Kassye</p>
@@ -88,7 +100,7 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="flex flex-col gap-20 items-center justify-center">
+      <div className="flex flex-col gap-20 items-center justify-center mx-4">
         <Image
           src="/ranch-1.png"
           alt="Espaço de convivência"
@@ -107,8 +119,8 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="pt-20 flex gap-6 items-center justify-center max-w-screen-xl mx-auto pb-12">
-        <div className="w-[48%] rounded-[2rem] shadow-lg shadow-gray-700 flex flex-col items-center justify-end">
+      <div className="pt-20 flex flex-col gap-6 items-center justify-center mx-4 max-w-screen-xl xl:mx-auto pb-6 lg:pb-8 md:flex-row">
+        <div className="md:w-[48%] rounded-[2rem] shadow-lg shadow-gray-700 flex flex-col items-center justify-end">
           <Image
             src="/yoga.png"
             alt="Yoga"
@@ -119,12 +131,12 @@ export default function Home() {
           />
           <div className="absolute text-center pb-6 space-y-4">
             <h3 className="font-light text-5xl text-sky-200">yoga</h3>
-            <p className="text-5xl text-zinc-50 font-cursive">
+            <p className="text-3xl lg:text-5xl text-zinc-50 font-cursive">
               com a Prof. Maga Miranda
             </p>
           </div>
         </div>
-        <div className="w-[48%] rounded-[2rem] shadow-lg shadow-gray-700 flex flex-col items-center justify-start">
+        <div className="md:w-[48%] rounded-[2rem] shadow-lg shadow-gray-700 flex flex-col items-center justify-start">
           <Image
             src="/dome-stars.png"
             alt="Domo sob as estrelas"
@@ -142,7 +154,7 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="max-w-screen-xl mx-auto rounded-[2rem] shadow-lg shadow-gray-700 flex flex-col items-center justify-start mb-20">
+      <div className="max-w-screen-xl mx-4 xl:mx-auto rounded-[2rem] shadow-lg shadow-gray-700 flex flex-col items-center justify-start mb-20">
         <Image
           src="/the-space.png"
           alt="O espaço Waru Piracaia"
@@ -178,6 +190,7 @@ export default function Home() {
           className="py-14"
         />
       </footer>
+      <BackToTop />
     </main>
   );
 }
