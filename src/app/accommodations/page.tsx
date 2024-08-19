@@ -2,6 +2,8 @@ import { Menu } from "@/components/menu";
 import { MyCarousel } from "@/components/my-carousel";
 import Image from "next/image";
 import { IconCard } from "./icon-card";
+import { Button } from "@/components/ui/button";
+import { BackToTop } from "@/components/back-to-top";
 
 export default function Accommodations() {
   const carouselImages = ["bg-home-3.png", "bg-home-2.png", "bg-home-1.png"];
@@ -11,20 +13,20 @@ export default function Accommodations() {
     "bg-home-1-mobile.png",
   ];
   return (
-    <main className="max-w-full bg-stone-300">
+    <main className="bg-stone-300 max-w-full">
       <Menu />
       <MyCarousel
         carouselImages={carouselImages}
         darker={true}
-        className="max-h-[90vh] hidden md:flex"
+        className="md:flex hidden max-h-[90vh]"
       />
 
       <MyCarousel
         carouselImages={carouselMobileImages}
         darker={true}
-        className="max-h-[90vh] md:hidden"
+        className="md:hidden max-h-[90vh]"
       />
-      <div className="flex flex-col xl:flex-row items-center justify-center gap-8 mx-8 py-16 xl:max-w-screen-xl xl:mx-auto">
+      <div className="flex xl:flex-row flex-col justify-center items-center gap-8 mx-8 xl:mx-auto py-16 xl:max-w-screen-xl">
         <Image
           src="/dome-2.png"
           alt="Domo visto de fora"
@@ -32,12 +34,12 @@ export default function Accommodations() {
           height={536}
           priority={true}
         />
-        <div className="flex flex-col md:flex-row xl:flex-col gap-4 xl:py-12 max-w-[700px] xl:max-w-[500px]">
+        <div className="flex md:flex-row flex-col xl:flex-col gap-4 xl:py-12 max-w-[700px] xl:max-w-[500px]">
           <div className="space-y-4">
-            <h1 className="text-5xl text-red-700 font-cursive">
+            <h1 className="font-cursive text-5xl text-red-700">
               Exclusividade e Tranquilidade
             </h1>
-            <p className="text-zinc-600 text-lg">
+            <p className="text-lg text-zinc-600">
               Com apenas dois domos disponíveis, sua estadia será marcada pela
               paz e pelo silêncio, longe do agito e da aglomeração.
               <br />
@@ -46,7 +48,7 @@ export default function Accommodations() {
               acolhedor e reservado, ideal para relaxar e renovar as energias.
             </p>
           </div>
-          <div className="self-center xl:self-auto flex flex-col items-center justify-center gap-2 w-60 p-4 aspect-square bg-white shadow-md shadow-gray-700 text-center rounded-2xl">
+          <div className="self-center xl:self-auto flex flex-col justify-center items-center gap-2 bg-white shadow-gray-700 shadow-md p-4 rounded-2xl w-60 text-center aspect-square">
             <Image
               src="/trophy.png"
               alt="Troféu"
@@ -54,17 +56,17 @@ export default function Accommodations() {
               height={55}
               priority={true}
             />
-            <h3 className="font-semibold text-red-500 px-12">
+            <h3 className="px-12 font-semibold text-red-500">
               Top 1% das acomodações no Airbnb
             </h3>
-            <p className="text-sm text-gray-600 font-medium">
+            <p className="font-medium text-gray-600 text-sm">
               Com base em avaliações, comentários e confiabilidade
             </p>
           </div>
         </div>
       </div>
 
-      <div className="bg-white flex flex-wrap justify-center gap-2 text-red-500 py-12 px-4">
+      <div className="flex flex-wrap justify-center gap-2 bg-white px-4 py-12 text-red-500">
         <IconCard
           src="/wifi-icon.svg"
           alt="Wi-fi"
@@ -121,6 +123,212 @@ export default function Accommodations() {
           label="Secador"
         />
       </div>
+      <div className="flex flex-col justify-center gap-8 bg-[#C0B4A1]/80 mx-4 xl:mx-auto my-20 p-14 rounded-3xl max-w-screen-xl">
+        <h2 className="font-cursive text-5xl text-red-600">O Interior</h2>
+        <div className="flex xl:flex-row flex-col justify-center items-center gap-8">
+          <Image
+            src="/inside-1.png"
+            alt="Interior 1"
+            width={820}
+            height={461}
+            priority={true}
+            className="lg:block hidden"
+          />
+          <div className="lg:hidden h-full">
+            <Image
+              src="/inside-1.png"
+              alt="Interior 1"
+              width={820}
+              height={461}
+              priority={true}
+            />
+            <p className="mt-4 text-lg text-zinc-600">
+              A estrutura única do domo cria{" "}
+              <span className="font-bold text-xl">
+                um ambiente amplo e intimista,
+              </span>{" "}
+              <br /> permitindo uma conexão profunda com a paisagem ao redor.{" "}
+            </p>
+          </div>
+          <Image
+            src="/inside-2.png"
+            alt="Interior 2"
+            width={341}
+            height={461}
+            priority={true}
+          />
+        </div>
+        <p className="lg:block hidden text-lg text-zinc-600">
+          A estrutura única do domo cria{" "}
+          <span className="font-bold text-xl">
+            um ambiente amplo e intimista,
+          </span>{" "}
+          <br /> permitindo uma conexão profunda com a paisagem ao redor.{" "}
+        </p>
+        <div className="flex lg:flex-row flex-col gap-8 mt-11">
+          <Image
+            src="/inside-3.png"
+            alt="Interior 3"
+            width={819}
+            height={461}
+            priority={true}
+          />
+          <div className="flex flex-col justify-center items-center gap-10">
+            <p className="text-lg text-zinc-600">
+              As <span className="font-bold text-xl">amplas janelas</span>{" "}
+              oferecem vistas panorâmicas deslumbrantes, cada amanhecer e
+              entardecer se tornam espetáculos inesquecíveis.
+            </p>
+            <Image
+              src="/inside-4.png"
+              alt="Interior 4"
+              width={344}
+              height={322}
+              priority={true}
+            />
+          </div>
+        </div>
+      </div>
+      <div className="flex flex-col justify-center gap-8 bg-white/40 mx-4 xl:mx-auto my-20 p-10 rounded-3xl max-w-screen-xl">
+        <h2 className="font-cursive text-5xl text-red-600">O Banheiro</h2>
+        <div className="flex lg:flex-row flex-col gap-8">
+          <Image
+            src="/bathroom-1.png"
+            alt="Banheiro 1"
+            width={258}
+            height={496}
+            priority={true}
+            className="xl:block hidden"
+          />
+          <div className="flex flex-col gap-8 max-w-[623px]">
+            <Image
+              src="/bathroom-2.png"
+              alt="Banheiro 2"
+              width={623}
+              height={369}
+              priority={true}
+            />
+            <p className="text-lg text-zinc-600">
+              Imagine-se relaxando em um tradicional ofurô de madeira, onde a
+              água quente proporciona uma sensação de profundo bem-estar.
+              Através da janela, uma vista espetacular do lago se revela,
+              criando um cenário perfeito de tranquilidade e beleza natural. 
+            </p>
+          </div>
+          <div className="flex flex-col justify-center items-center gap-8">
+            <Image
+              src="/bathroom-3.png"
+              alt="Banheiro 3"
+              width={247}
+              height={369}
+              priority={true}
+            />
+            <Image
+              src="/ofuro-wood-signature.svg"
+              alt="Selo Wood Signature Ofurô"
+              width={156}
+              height={114}
+              priority={true}
+            />
+          </div>
+        </div>
+      </div>
+      <div className="flex flex-col justify-center items-center lg:items-start gap-8 bg-white mx-4 xl:mx-auto my-20 p-10 rounded-3xl max-w-screen-xl">
+        <h2 className="font-cursive text-5xl text-red-600">Versatilidade</h2>
+        <p className="max-w-[572px] lg:max-w-full font-medium text-lg text-zinc-600">
+          Oferecemos duas acomodações exclusivas, cada uma projetada para
+          proporcionar conforto e tranquilidade em meio à natureza.
+        </p>
+        <div className="flex lg:flex-row flex-col gap-8 mt-4 max-w-[572px] lg:max-w-full">
+          <div className="flex flex-col gap-8 lg:max-w-[50%]">
+            <Image
+              src="/bed-dome-1.png"
+              alt="Cama domo 1"
+              width={572}
+              height={322}
+              priority={true}
+            />
+            <p className="text-3xl text-red-700">Domo 1</p>
+            <p className="max-w-[572px] text-xl text-zinc-600">
+              Equipado com uma cama de casal, ideal para casais que buscam um
+              refúgio romântico e sereno. Desfrute de uma estadia única e
+              personalizada, onde cada detalhe foi pensado para garantir seu
+              bem-estar e conexão.
+            </p>
+            <Button className="bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase">
+              Reservar domo 1
+            </Button>
+          </div>
+          <div className="flex flex-col gap-8">
+            <Image
+              src="/bed-dome-2.png"
+              alt="Cama domo 2"
+              width={549}
+              height={322}
+              priority={true}
+            />
+            <p className="text-3xl text-red-700">Domo 2</p>
+            <p className="max-w-[549px] text-xl text-zinc-600">
+              Versátil e espaçoso, possui duas camas de solteiro que podem ser
+              unidas para formar uma cama de casal, além de uma caminha
+              adicional, acomodando confortavelmente até três pessoas.
+            </p>
+            <Button className="bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase">
+              Reservar domo 2
+            </Button>
+          </div>
+        </div>
+      </div>
+      <div className="flex xl:flex-row flex-col-reverse justify-center items-center xl:items-start gap-6 bg-[#BCBDAC] mx-4 xl:mx-auto my-10 p-10 rounded-3xl max-w-screen-xl">
+        <Image
+          src="/project.png"
+          alt="Projeto do domo"
+          width={810}
+          height={556}
+          priority={true}
+        />
+        <div className="max-w-[810px]">
+          <h2 className="font-cursive text-6xl text-cyan-700">O Projeto</h2>
+          <p className="mt-6 text-xl text-zinc-600">
+            Com um design cuidadosamente planejado, nossa suíte oferece{" "}
+            <strong>conforto e privacidade</strong>, integrando-se
+            harmoniosamente com a natureza ao redor.
+            <br />
+            <br />
+            Explore cada cantinho deste espaço acolhedor e prepare-se para uma
+            estadia inesquecível
+          </p>
+        </div>
+      </div>
+      <div className="flex flex-col justify-center items-center pb-16 w-full">
+        <Image
+          src="/dome-shape.svg"
+          alt="Formatos do domo"
+          width={280}
+          height={207}
+          priority={true}
+          className="py-12"
+        />
+        <Button className="bg-[#4D7146] hover:bg-[#355030] p-8 w-fit font-semibold text-xl text-zinc-50 uppercase">
+          saiba mais sobre <br className="md:hidden" /> domos geodésicos
+        </Button>
+      </div>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4354.578682825727!2d-46.32311522468516!3d-23.059035779148182!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cea3eb9d95824b%3A0xaae04454bdd2f9d1!2sWaru%20Piracaia!5e1!3m2!1spt-BR!2sbr!4v1723410125447!5m2!1spt-BR!2sbr"
+        loading="lazy"
+        className="w-full h-96"
+      ></iframe>
+      <footer className="flex justify-center bg-stone-500 w-full">
+        <Image
+          src="/white-logo.svg"
+          alt="Logo Waru Piracaia"
+          width={165}
+          height={58}
+          priority={true}
+          className="py-14"
+        />
+      </footer>
+      <BackToTop />
     </main>
   );
 }
