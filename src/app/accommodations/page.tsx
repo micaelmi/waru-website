@@ -4,6 +4,7 @@ import Image from "next/image";
 import { IconCard } from "./icon-card";
 import { Button } from "@/components/ui/button";
 import { BackToTop } from "@/components/back-to-top";
+import { Footer } from "@/components/footer";
 
 export default function Accommodations() {
   const carouselImages = ["bg-home-3.png", "bg-home-2.png", "bg-home-1.png"];
@@ -34,34 +35,36 @@ export default function Accommodations() {
           height={536}
           priority={true}
         />
-        <div className="flex md:flex-row flex-col xl:flex-col gap-4 xl:py-12 max-w-[700px] xl:max-w-[500px]">
+        <div className="flex md:flex-row flex-col xl:flex-col gap-12 xl:py-12 max-w-[700px] xl:max-w-[500px]">
           <div className="space-y-4">
             <h1 className="font-cursive text-5xl text-red-700">
               Exclusividade e Tranquilidade
             </h1>
             <p className="text-lg text-zinc-600">
               Com apenas dois domos disponíveis, sua estadia será marcada pela
-              paz e pelo silêncio, longe do agito e da aglomeração.
-              <br />
-              <br />
-              Experimente momentos de pura tranquilidade em um ambiente
-              acolhedor e reservado, ideal para relaxar e renovar as energias.
+              tranquilidade, longe do agito e da aglomeração. Ideal para relaxar
+              e renovar as energias.
             </p>
           </div>
-          <div className="self-center xl:self-auto flex flex-col justify-center items-center gap-2 bg-white shadow-gray-700 shadow-md p-4 rounded-2xl w-60 text-center aspect-square">
-            <Image
-              src="/trophy.png"
-              alt="Troféu"
-              width={55}
-              height={55}
-              priority={true}
-            />
-            <h3 className="px-12 font-semibold text-red-500">
-              Top 1% das acomodações no Airbnb
-            </h3>
-            <p className="font-medium text-gray-600 text-sm">
-              Com base em avaliações, comentários e confiabilidade
-            </p>
+          <div className="flex flex-col items-center lg:items-start gap-6 lg:gap-12">
+            <div className="self-center xl:self-auto flex flex-col justify-center items-center gap-2 bg-white shadow-gray-700 shadow-md p-4 rounded-2xl w-60 text-center aspect-square">
+              <Image
+                src="/trophy.png"
+                alt="Troféu"
+                width={55}
+                height={55}
+                priority={true}
+              />
+              <h3 className="px-12 font-semibold text-red-500">
+                Top 1% das acomodações no Airbnb
+              </h3>
+              <p className="font-medium text-gray-600 text-sm">
+                Com base em avaliações, comentários e confiabilidade
+              </p>
+            </div>
+            <Button className="bg-red-800 hover:bg-red-700 w-fit font-semibold text-zinc-50 uppercase">
+              Reservar
+            </Button>
           </div>
         </div>
       </div>
@@ -123,113 +126,131 @@ export default function Accommodations() {
           label="Secador"
         />
       </div>
-      <div className="flex flex-col justify-center gap-8 bg-[#C0B4A1]/80 mx-4 xl:mx-auto my-20 p-14 rounded-3xl max-w-screen-xl">
-        <h2 className="font-cursive text-5xl text-red-600">O Interior</h2>
-        <div className="flex xl:flex-row flex-col justify-center items-center gap-8">
-          <Image
-            src="/inside-1.png"
-            alt="Interior 1"
-            width={820}
-            height={461}
-            priority={true}
-            className="lg:block hidden"
-          />
-          <div className="lg:hidden h-full">
+      <div className="flex flex-col items-center my-10">
+        <Image
+          src="/sliced-logo.png"
+          alt="Detalhe logo"
+          width={250}
+          height={97}
+          priority={true}
+        />
+        <div className="flex flex-col justify-center gap-4 lg:gap-8 bg-[#C0B4A1]/80 mx-4 xl:mx-auto p-8 lg:p-14 rounded-3xl max-w-screen-xl">
+          <h2 className="font-cursive text-5xl text-red-600">O Interior</h2>
+          <div className="flex xl:flex-row flex-col justify-center items-center gap-8">
             <Image
               src="/inside-1.png"
               alt="Interior 1"
               width={820}
               height={461}
               priority={true}
+              className="lg:block hidden"
             />
-            <p className="mt-4 text-lg text-zinc-600">
-              A estrutura única do domo cria{" "}
-              <span className="font-bold text-xl">
-                um ambiente amplo e intimista,
-              </span>{" "}
-              <br /> permitindo uma conexão profunda com a paisagem ao redor.{" "}
-            </p>
-          </div>
-          <Image
-            src="/inside-2.png"
-            alt="Interior 2"
-            width={341}
-            height={461}
-            priority={true}
-          />
-        </div>
-        <p className="lg:block hidden text-lg text-zinc-600">
-          A estrutura única do domo cria{" "}
-          <span className="font-bold text-xl">
-            um ambiente amplo e intimista,
-          </span>{" "}
-          <br /> permitindo uma conexão profunda com a paisagem ao redor.{" "}
-        </p>
-        <div className="flex lg:flex-row flex-col gap-8 mt-11">
-          <Image
-            src="/inside-3.png"
-            alt="Interior 3"
-            width={819}
-            height={461}
-            priority={true}
-          />
-          <div className="flex flex-col justify-center items-center gap-10">
-            <p className="text-lg text-zinc-600">
-              As <span className="font-bold text-xl">amplas janelas</span>{" "}
-              oferecem vistas panorâmicas deslumbrantes, cada amanhecer e
-              entardecer se tornam espetáculos inesquecíveis.
-            </p>
+            <div className="lg:hidden h-full">
+              <Image
+                src="/inside-1.png"
+                alt="Interior 1"
+                width={820}
+                height={461}
+                priority={true}
+              />
+              <p className="mt-4 text-lg text-zinc-600">
+                A estrutura única do domo cria{" "}
+                <span className="font-bold text-xl">
+                  um ambiente amplo e intimista,
+                </span>{" "}
+                <br /> permitindo uma conexão profunda com a paisagem ao redor.{" "}
+              </p>
+            </div>
             <Image
-              src="/inside-4.png"
-              alt="Interior 4"
-              width={344}
-              height={322}
+              src="/inside-2.png"
+              alt="Interior 2"
+              width={341}
+              height={461}
               priority={true}
             />
+          </div>
+          <p className="lg:block hidden text-lg text-zinc-600">
+            A estrutura única do domo cria{" "}
+            <span className="font-bold text-xl">
+              um ambiente amplo e intimista,
+            </span>{" "}
+            <br /> permitindo uma conexão profunda com a paisagem ao redor.{" "}
+          </p>
+          <div className="flex lg:flex-row flex-col gap-8 mt-11">
+            <Image
+              src="/inside-3.png"
+              alt="Interior 3"
+              width={819}
+              height={461}
+              priority={true}
+            />
+            <div className="flex flex-col justify-center items-center gap-10">
+              <p className="max-w-[344px] text-lg text-zinc-600">
+                As <span className="font-bold text-xl">amplas janelas</span>{" "}
+                oferecem vistas panorâmicas deslumbrantes, cada amanhecer e
+                entardecer se tornam espetáculos inesquecíveis.
+              </p>
+              <Image
+                src="/inside-4.png"
+                alt="Interior 4"
+                width={344}
+                height={322}
+                priority={true}
+              />
+            </div>
           </div>
         </div>
       </div>
-      <div className="flex flex-col justify-center gap-8 bg-white/40 mx-4 xl:mx-auto my-20 p-10 rounded-3xl max-w-screen-xl">
-        <h2 className="font-cursive text-5xl text-red-600">O Banheiro</h2>
-        <div className="flex lg:flex-row flex-col gap-8">
-          <Image
-            src="/bathroom-1.png"
-            alt="Banheiro 1"
-            width={258}
-            height={496}
-            priority={true}
-            className="xl:block hidden"
-          />
-          <div className="flex flex-col gap-8 max-w-[623px]">
+      <div className="flex flex-col items-center my-10">
+        <Image
+          src="/sliced-logo.png"
+          alt="Detalhe logo"
+          width={250}
+          height={97}
+          priority={true}
+        />
+        <div className="flex flex-col justify-center gap-8 bg-white/40 mx-4 xl:mx-auto p-10 rounded-3xl max-w-screen-xl">
+          <h2 className="font-cursive text-5xl text-red-600">O Banheiro</h2>
+          <div className="flex lg:flex-row flex-col gap-8">
             <Image
-              src="/bathroom-2.png"
-              alt="Banheiro 2"
-              width={623}
-              height={369}
+              src="/bathroom-1.png"
+              alt="Banheiro 1"
+              width={258}
+              height={496}
               priority={true}
+              className="xl:block hidden"
             />
-            <p className="text-lg text-zinc-600">
-              Imagine-se relaxando em um tradicional ofurô de madeira, onde a
-              água quente proporciona uma sensação de profundo bem-estar.
-              Através da janela, uma vista espetacular do lago se revela,
-              criando um cenário perfeito de tranquilidade e beleza natural. 
-            </p>
-          </div>
-          <div className="flex flex-col justify-center items-center gap-8">
-            <Image
-              src="/bathroom-3.png"
-              alt="Banheiro 3"
-              width={247}
-              height={369}
-              priority={true}
-            />
-            <Image
-              src="/ofuro-wood-signature.svg"
-              alt="Selo Wood Signature Ofurô"
-              width={156}
-              height={114}
-              priority={true}
-            />
+            <div className="flex flex-col gap-8 max-w-[623px]">
+              <Image
+                src="/bathroom-2.png"
+                alt="Banheiro 2"
+                width={623}
+                height={369}
+                priority={true}
+              />
+              <p className="text-lg text-zinc-600">
+                Imagine-se relaxando em um tradicional ofurô de madeira, onde a
+                água quente proporciona uma sensação de profundo bem-estar.
+                Através da janela, uma vista espetacular do lago se revela,
+                criando um cenário perfeito de tranquilidade e beleza natural. 
+              </p>
+            </div>
+            <div className="flex flex-col justify-center items-center gap-8">
+              <Image
+                src="/bathroom-3.png"
+                alt="Banheiro 3"
+                width={247}
+                height={369}
+                priority={true}
+              />
+              <Image
+                src="/ofuro-wood-signature.svg"
+                alt="Selo Wood Signature Ofurô"
+                width={156}
+                height={114}
+                priority={true}
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -296,11 +317,11 @@ export default function Accommodations() {
             <br />
             <br />
             Explore cada cantinho deste espaço acolhedor e prepare-se para uma
-            estadia inesquecível
+            estadia inesquecível.
           </p>
         </div>
       </div>
-      <div className="flex flex-col justify-center items-center pb-16 w-full">
+      {/* <div className="flex flex-col justify-center items-center pb-16 w-full">
         <Image
           src="/dome-shape.svg"
           alt="Formatos do domo"
@@ -312,22 +333,13 @@ export default function Accommodations() {
         <Button className="bg-[#4D7146] hover:bg-[#355030] p-8 w-fit font-semibold text-xl text-zinc-50 uppercase">
           saiba mais sobre <br className="md:hidden" /> domos geodésicos
         </Button>
-      </div>
+      </div> */}
       <iframe
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4354.578682825727!2d-46.32311522468516!3d-23.059035779148182!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cea3eb9d95824b%3A0xaae04454bdd2f9d1!2sWaru%20Piracaia!5e1!3m2!1spt-BR!2sbr!4v1723410125447!5m2!1spt-BR!2sbr"
         loading="lazy"
-        className="w-full h-96"
+        className="mt-20 w-full h-96"
       ></iframe>
-      <footer className="flex justify-center bg-stone-500 w-full">
-        <Image
-          src="/white-logo.svg"
-          alt="Logo Waru Piracaia"
-          width={165}
-          height={58}
-          priority={true}
-          className="py-14"
-        />
-      </footer>
+      <Footer />
       <BackToTop />
     </main>
   );

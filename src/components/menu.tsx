@@ -13,8 +13,8 @@ import { List } from "@phosphor-icons/react";
 
 export function Menu() {
   return (
-    <header className="absolute w-full z-10">
-      <div className="max-w-7xl mx-4 xl:mx-auto mt-4 flex justify-between items-center">
+    <header className="z-10 absolute w-full">
+      <div className="flex justify-between items-center mx-4 xl:mx-auto mt-4 max-w-7xl">
         <Image
           src="/white-logo.svg"
           alt="Logo Waru Piracaia"
@@ -23,12 +23,12 @@ export function Menu() {
           priority={true}
         />
         <Sheet>
-          <SheetTrigger className="lg:hidden text-white text-4xl">
+          <SheetTrigger className="lg:hidden text-4xl text-white">
             <List />
           </SheetTrigger>
           <SheetContent
             side="top"
-            className="bg-zinc-950 text-slate-50 h-screen flex items-center justify-center"
+            className="flex justify-center items-center bg-zinc-950 h-screen text-slate-50"
           >
             <SheetHeader>
               <SheetTitle className="hidden">Menu</SheetTitle>
@@ -47,43 +47,43 @@ function MenuLinks({ style }: { style: string }) {
   return (
     <nav className={style}>
       <Link
-        className="hover:underline underline-offset-2 hover:text-zinc-50 transition-opacity"
+        className="hover:text-zinc-50 underline-offset-2 hover:underline transition-opacity"
         href="/"
       >
         Home
       </Link>
-      <Link
-        className="hover:underline underline-offset-2 hover:text-zinc-50 transition-opacity"
+      {/* <Link
+        className="hover:text-zinc-50 underline-offset-2 hover:underline transition-opacity"
         href="#"
       >
         Sobre nós
-      </Link>
+      </Link> */}
       <Link
-        className="hover:underline underline-offset-2 hover:text-zinc-50 transition-opacity"
+        className="hover:text-zinc-50 underline-offset-2 hover:underline transition-opacity"
         href="/accommodations"
       >
         Acomodações
       </Link>
       <Link
-        className="hover:underline underline-offset-2 hover:text-zinc-50 transition-opacity"
+        className="hover:text-zinc-50 underline-offset-2 hover:underline transition-opacity"
         href="#"
       >
         O Espaço
       </Link>
       <Link
-        className="hover:underline underline-offset-2 hover:text-zinc-50 transition-opacity"
-        href="#"
+        className="hover:text-zinc-50 underline-offset-2 hover:underline transition-opacity"
+        href="/piracaia"
       >
         Piracaia
       </Link>
       <Link
-        className="hover:underline underline-offset-2 hover:text-zinc-50 transition-opacity"
+        className="hover:text-zinc-50 underline-offset-2 hover:underline transition-opacity"
         href="#"
       >
         Contato
       </Link>
       <Link
-        className="hover:underline underline-offset-2 hover:text-zinc-50 transition-opacity"
+        className="hover:text-zinc-50 underline-offset-2 hover:underline transition-opacity"
         href="#"
       >
         EN

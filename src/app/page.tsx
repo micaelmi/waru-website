@@ -1,4 +1,5 @@
 import { BackToTop } from "@/components/back-to-top";
+import { Footer } from "@/components/footer";
 import { Menu } from "@/components/menu";
 import { MyCarousel } from "@/components/my-carousel";
 import { Button } from "@/components/ui/button";
@@ -12,7 +13,14 @@ export default function Home() {
     "bg-home-2-mobile.png",
     "bg-home-3-mobile.png",
   ];
-  const domeImages = ["dome-1.png"];
+  const domeImages = [
+    "dome-1.png",
+    "dome-carousel-2.png",
+    "dome-carousel-3.png",
+    "dome-carousel-4.png",
+    "dome-carousel-5.png",
+    "dome-carousel-6.png",
+  ];
 
   return (
     <main className="bg-stone-300 max-w-full">
@@ -101,20 +109,29 @@ export default function Home() {
       </div>
 
       <div className="flex flex-col justify-center items-center gap-20 mx-4">
-        <Image
-          src="/ranch-1.png"
-          alt="Espaço de convivência"
-          width={1373}
-          height={775}
-          priority={true}
-        />
+        <div className="flex flex-col items-center">
+          <Image
+            src="/sliced-logo.png"
+            alt="Detalhe logo"
+            width={250}
+            height={97}
+            priority={true}
+          />
+          <Image
+            src="/ranch-1.png"
+            alt="Espaço de convivência"
+            width={1373}
+            height={775}
+            priority={true}
+          />
+        </div>
         <div className="flex flex-col justify-center items-center space-y-10">
           <p className="max-w-[400px] font-medium text-center text-gray-700 text-lg">
             Venha para o Waru Piracaia, onde a natureza, o conforto e a
             hospitalidade se encontram para criar memórias inesquecíveis.
           </p>
-          <Button className="bg-indigo-600 hover:bg-indigo-500 p-6 font-semibold text-xl text-zinc-50 uppercase">
-            Reservar agora
+          <Button className="bg-red-800 hover:bg-red-700 font-semibold text-zinc-50 uppercase">
+            Reservar
           </Button>
         </div>
       </div>
@@ -154,15 +171,25 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="flex flex-col justify-start items-center shadow-gray-700 shadow-lg mx-4 xl:mx-auto mb-20 rounded-[2rem] max-w-screen-xl">
-        <Image
-          src="/the-space.png"
-          alt="O espaço Waru Piracaia"
-          width={1360}
-          height={579}
-          priority={true}
-          className="relative"
-        />
+      <div className="flex flex-col justify-start items-center mx-4 xl:mx-auto mb-20 rounded-[2rem] max-w-screen-xl">
+        <div className="flex flex-col items-center">
+          <Image
+            src="/the-space.png"
+            alt="O espaço Waru Piracaia"
+            width={1360}
+            height={579}
+            priority={true}
+            className="relative"
+          />
+          <Image
+            src="/sliced-logo.png"
+            alt="Detalhe logo"
+            width={250}
+            height={97}
+            priority={true}
+            className="rotate-180"
+          />
+        </div>
         <div className="absolute space-y-2 pt-6 text-center">
           <h3 className="font-light text-4xl text-indigo-400">o espaço</h3>
         </div>
@@ -180,16 +207,7 @@ export default function Home() {
         />
       </div>
 
-      <footer className="flex justify-center bg-stone-500 w-full">
-        <Image
-          src="/white-logo.svg"
-          alt="Logo Waru Piracaia"
-          width={165}
-          height={58}
-          priority={true}
-          className="py-14"
-        />
-      </footer>
+      <Footer />
       <BackToTop />
     </main>
   );
