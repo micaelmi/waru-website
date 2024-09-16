@@ -174,7 +174,7 @@ export default function Home() {
       <div className="flex flex-col justify-start items-center mx-4 xl:mx-auto mb-20 rounded-[2rem] max-w-screen-xl">
         <div className="flex flex-col items-center">
           <Image
-            src="/the-space.png"
+            src="/place-1.png"
             alt="O espaço Waru Piracaia"
             width={1360}
             height={579}

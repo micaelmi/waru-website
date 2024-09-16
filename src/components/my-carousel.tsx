@@ -56,13 +56,13 @@ export function MyCarousel({
           }`}
         />
       )}
-      <div className="absolute bottom-8 flex gap-4">
+      <div className="bottom-4 md:bottom-8 absolute flex gap-4">
         {carouselImages.map((_, index) => {
           return (
             <div
               key={index}
               onClick={() => navigateToImage(index)}
-              className="text-2xl text-zinc-50 cursor-pointer hover:text-amber-300 transition-colors"
+              className="text-xl text-zinc-50 md:text-2xl hover:text-amber-300 transition-colors cursor-pointer"
             >
               {index === currentImageIndex ? (
                 <Circle weight="fill" />

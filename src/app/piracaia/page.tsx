@@ -1,10 +1,13 @@
-import { Menu } from "@/components/menu";
-import { MyCarousel } from "@/components/my-carousel";
-import Image from "next/image";
-import { Button } from "@/components/ui/button";
+import { AttractionCard } from "@/components/attraction-card";
 import { BackToTop } from "@/components/back-to-top";
 import { Footer } from "@/components/footer";
-import { AttractionCard } from "@/components/attraction-card";
+import { Menu } from "@/components/menu";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Piracaia | Waru Piracaia",
+  description: "Conheça algumas atrações e restaurantes da cidade Piracaia.",
+};
 
 export default function Piracaia() {
   return (
@@ -87,6 +90,43 @@ export default function Piracaia() {
             image="represa.png"
             title="Represa do Rio Cachoeira"
             description="Vital para garantir o fornecimento de água da Grande São Paulo, além de oferecer belas paisagens."
+          />
+        </div>
+      </div>
+      <div className="px-4 py-20 w-full">
+        <h1 className="mb-8 font-cursive text-7xl text-center text-red-700">
+          Onde comer
+        </h1>
+        <div className="flex flex-wrap justify-center items-center gap-16 mx-auto max-w-screen-xl">
+          <AttractionCard
+            image="porta-ao-lado.png"
+            title="Porta ao Lado"
+            description="Local charmoso, ótima comida brasileira contemporânea."
+          />
+          <AttractionCard
+            image="cervejaria-rolfsen.png"
+            title="Cervejaria Rolfsen"
+            description="Além de produzir a excelente cerveja artesanal, oferece refeições e música ao vivo aos sábados."
+          />
+          <AttractionCard
+            image="pizzaria-portifolio.png"
+            title="Portifolio Pizzaria"
+            description="Tradicional pizzaria no centro de Piracaia."
+          />
+          <AttractionCard
+            image="alambique.png"
+            title="Alambique Lafaiete"
+            description="Vende cachaça, licor, doces e queijos caseiros."
+          />
+          <AttractionCard
+            image="hakuo.png"
+            title="Hakuo"
+            description="Logo na entrada da cidade, dentro do supermercado."
+          />
+          <AttractionCard
+            image="bergamo.png"
+            title="Bergamo"
+            description="Um dos melhores restaurantes de cozinha italiana da região."
           />
         </div>
       </div>

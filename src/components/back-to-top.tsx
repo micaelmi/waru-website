@@ -26,12 +26,12 @@ export function BackToTop() {
   };
 
   return (
-    <div className="fixed bottom-4 right-4">
+    <div className="right-4 bottom-4 z-50 fixed">
       {isVisible && (
         <button
           onClick={scrollToTop}
           title="Voltar ao topo"
-          className="bg-blue-500 text-white p-2 rounded-full shadow-lg hover:bg-blue-700 transition-colors"
+          className="relative bg-blue-500 hover:bg-blue-700 shadow-lg p-2 rounded-full text-white transition-colors"
         >
           <ArrowUp size={24} />
         </button>

@@ -1,10 +1,17 @@
-import { Menu } from "@/components/menu";
-import { MyCarousel } from "@/components/my-carousel";
-import Image from "next/image";
-import { IconCard } from "./icon-card";
-import { Button } from "@/components/ui/button";
 import { BackToTop } from "@/components/back-to-top";
 import { Footer } from "@/components/footer";
+import { Menu } from "@/components/menu";
+import { MyCarousel } from "@/components/my-carousel";
+import { Button } from "@/components/ui/button";
+import type { Metadata } from "next";
+import Image from "next/image";
+import { IconCard } from "./icon-card";
+
+export const metadata: Metadata = {
+  title: "Acomodações | Waru Piracaia",
+  description:
+    "Descubra um Refúgio de Tranquilidade e Conexão com a Natureza. Conheça nossas acomodações e faça sua reserva.",
+};
 
 export default function Accommodations() {
   const carouselImages = ["bg-home-3.png", "bg-home-2.png", "bg-home-1.png"];
