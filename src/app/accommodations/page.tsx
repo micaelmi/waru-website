@@ -1,11 +1,13 @@
 import { BackToTop } from "@/components/back-to-top";
 import { Footer } from "@/components/footer";
+import { IconCard } from "@/components/icon-card";
 import { Menu } from "@/components/menu";
 import { MyCarousel } from "@/components/my-carousel";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import Image from "next/image";
-import { IconCard } from "./icon-card";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Acomodações | Waru Piracaia",
@@ -261,7 +263,10 @@ export default function Accommodations() {
           </div>
         </div>
       </div>
-      <div className="flex flex-col justify-center items-center lg:items-start gap-8 bg-white mx-4 xl:mx-auto my-20 p-10 rounded-3xl max-w-screen-xl">
+      <div
+        className="flex flex-col justify-center items-center lg:items-start gap-8 bg-white mx-4 xl:mx-auto my-20 p-10 rounded-3xl max-w-screen-xl"
+        id="dome-options"
+      >
         <h2 className="font-cursive text-5xl text-red-600">Versatilidade</h2>
         <p className="max-w-[572px] lg:max-w-full font-medium text-lg text-zinc-600">
           Oferecemos duas acomodações exclusivas, cada uma projetada para
@@ -283,9 +288,21 @@ export default function Accommodations() {
               personalizada, onde cada detalhe foi pensado para garantir seu
               bem-estar e conexão.
             </p>
-            <Button className="bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase">
+            <Link
+              href="https://airbnb.com/h/waru"
+              target="_blank"
+              className={cn(
+                buttonVariants({ variant: "default" }),
+                "bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
+              )}
+            >
+              <img
+                src="airbnb-icon.svg"
+                alt="Airbnb logo"
+                className="w-[24px]"
+              />
               Reservar domo 1
-            </Button>
+            </Link>
           </div>
           <div className="flex flex-col gap-8">
             <Image
@@ -301,9 +318,21 @@ export default function Accommodations() {
               unidas para formar uma cama de casal, além de uma caminha
               adicional, acomodando confortavelmente até três pessoas.
             </p>
-            <Button className="bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase">
+            <Link
+              href="https://airbnb.com/h/waru2"
+              target="_blank"
+              className={cn(
+                buttonVariants({ variant: "default" }),
+                "bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
+              )}
+            >
+              <img
+                src="airbnb-icon.svg"
+                alt="Airbnb logo"
+                className="w-[24px]"
+              />
               Reservar domo 2
-            </Button>
+            </Link>
           </div>
         </div>
       </div>

@@ -2,9 +2,11 @@ import { BackToTop } from "@/components/back-to-top";
 import { Footer } from "@/components/footer";
 import { Menu } from "@/components/menu";
 import { MyCarousel } from "@/components/my-carousel";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import { Star } from "@phosphor-icons/react/dist/ssr";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   const carouselImages = ["bg-home-1.png", "bg-home-2.png", "bg-home-3.png"];
@@ -58,9 +60,15 @@ export default function Home() {
             quem busca escapar do ritmo acelerado da vida urbana e se reconectar
             com o essencial.
           </p>
-          <Button className="bg-red-800 hover:bg-red-700 font-semibold text-zinc-50 uppercase">
+          <Link
+            href="accommodations#dome-options"
+            className={cn(
+              buttonVariants({ variant: "default" }),
+              "bg-red-800 hover:bg-red-700 font-semibold text-zinc-50 uppercase"
+            )}
+          >
             Reservar
-          </Button>
+          </Link>
         </div>
       </div>
 
@@ -130,9 +138,15 @@ export default function Home() {
             Venha para o Waru Piracaia, onde a natureza, o conforto e a
             hospitalidade se encontram para criar memórias inesquecíveis.
           </p>
-          <Button className="bg-red-800 hover:bg-red-700 font-semibold text-zinc-50 uppercase">
+          <Link
+            href="accommodations#dome-options"
+            className={cn(
+              buttonVariants({ variant: "default" }),
+              "bg-red-800 hover:bg-red-700 font-semibold text-zinc-50 uppercase"
+            )}
+          >
             Reservar
-          </Button>
+          </Link>
         </div>
       </div>
 

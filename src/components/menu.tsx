@@ -78,7 +78,7 @@ function MenuLinks({ style }: { style: string }) {
       </Link>
       <Link
         className="hover:text-zinc-50 underline-offset-2 hover:underline transition-opacity"
-        href="#"
+        href="/contact"
       >
         Contato
       </Link>
