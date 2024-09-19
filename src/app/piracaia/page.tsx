@@ -82,8 +82,8 @@ export default function Piracaia() {
             description="Conta com lago, pista de Cooper, playground, quadra de areia, viveiro de mudas, orquidário e lanchonete."
           />
           <AttractionCard
-            image="cachoeira-peao.png"
-            title="Cachoeira do Peão"
+            image="cachoeira-piao.png"
+            title="Cachoeira do Pião"
             description="Localizada no bairro rural do Pião, cerca de 25 km do centro da cidade, o trajeto é cercado por natureza."
           />
           <AttractionCard

@@ -2,9 +2,9 @@ import { BackToTop } from "@/components/back-to-top";
 import { Footer } from "@/components/footer";
 import { Menu } from "@/components/menu";
 import { MyCarousel } from "@/components/my-carousel";
-import { Button, buttonVariants } from "@/components/ui/button";
+import TestimonialsCarousel from "@/components/testimonials-carousel";
+import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import { Star } from "@phosphor-icons/react/dist/ssr";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -90,30 +90,21 @@ export default function Home() {
             natural e serenidade, criando um ambiente ideal para relaxamento e
             reflexão.
           </p>
-          <Button className="bg-zinc-400 hover:bg-zinc-300 font-semibold text-gray-600">
+          <Link
+            href="accommodations"
+            className={cn(
+              buttonVariants({ variant: "default" }),
+              "bg-zinc-400 hover:bg-zinc-300 font-semibold text-gray-600"
+            )}
+          >
             Acomodações
-          </Button>
+          </Link>
         </div>
       </div>
 
-      <div className="flex flex-col justify-center items-center gap-10 mx-4 py-20 text-gray-600">
+      <div className="flex flex-col justify-center items-center gap-10 mx-4 py-20 text-gray-600 overflow-hidden">
         <h3 className="font-cursive text-6xl">Depoimentos</h3>
-        <div className="flex flex-col items-center">
-          <p className="font-bold">Kassye</p>
-          <div className="flex gap-2">
-            <Star weight="fill" />
-            <Star weight="fill" />
-            <Star weight="fill" />
-            <Star weight="fill" />
-            <Star weight="fill" />
-          </div>
-          <p className="py-8 max-w-lg font-medium text-center text-lg">
-            “Fomos com a expectativa de ser uma hospedagem criativa,
-            aconchegante que nos desse uma boa visão da natureza, e podemos
-            dizer que foi exatamente isto que tivemos ao nos hospedarmos no
-            Waru.”
-          </p>
-        </div>
+        <TestimonialsCarousel />
       </div>
 
       <div className="flex flex-col justify-center items-center gap-20 mx-4">
