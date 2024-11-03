@@ -38,7 +38,7 @@ export default function TestimonialsCarousel() {
   ];
   return (
     <Carousel
-      className="px-6 max-w-xl"
+      className="px-6 max-w-full lg:max-w-xl"
       opts={{
         loop: true,
       }}

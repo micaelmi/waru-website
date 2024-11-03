@@ -3,6 +3,7 @@ import { Footer } from "@/components/footer";
 import { IconCard } from "@/components/icon-card";
 import { Menu } from "@/components/menu";
 import { MyCarousel } from "@/components/my-carousel";
+import { Top1Card } from "@/components/top-1-card";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
@@ -56,24 +57,16 @@ export default function Accommodations() {
             </p>
           </div>
           <div className="flex flex-col items-center lg:items-start gap-6 lg:gap-12">
-            <div className="self-center xl:self-auto flex flex-col justify-center items-center gap-2 bg-white shadow-gray-700 shadow-md p-4 rounded-2xl w-60 text-center aspect-square">
-              <Image
-                src="/trophy.png"
-                alt="Troféu"
-                width={55}
-                height={55}
-                priority={true}
-              />
-              <h3 className="px-12 font-semibold text-red-500">
-                Top 1% das acomodações no Airbnb
-              </h3>
-              <p className="font-medium text-gray-600 text-sm">
-                Com base em avaliações, comentários e confiabilidade
-              </p>
-            </div>
-            <Button className="bg-red-800 hover:bg-red-700 w-fit font-semibold text-zinc-50 uppercase">
+            <Top1Card />
+            <Link
+              href="accommodations#dome-options"
+              className={cn(
+                buttonVariants({ variant: "default" }),
+                "bg-[#B75151] hover:bg-red-700 font-semibold text-zinc-50 uppercase"
+              )}
+            >
               Reservar
-            </Button>
+            </Link>
           </div>
         </div>
       </div>
@@ -293,7 +286,7 @@ export default function Accommodations() {
               target="_blank"
               className={cn(
                 buttonVariants({ variant: "default" }),
-                "bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
+                "bg-[#B75151] hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
               )}
             >
               <img
@@ -323,7 +316,7 @@ export default function Accommodations() {
               target="_blank"
               className={cn(
                 buttonVariants({ variant: "default" }),
-                "bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
+                "bg-[#B75151] hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
               )}
             >
               <img

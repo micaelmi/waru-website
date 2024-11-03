@@ -118,7 +118,7 @@ export default function Place() {
       <div className="bg-[#D2F8E2]">
         <div className="mx-auto px-8 lg:px-12 pt-20 max-w-screen-xl">
           <div className="flex lg:flex-row flex-col gap-4 lg:gap-12 mb-8">
-            <h2 className="font-cursive text-5xl text-red-800">O Entorno</h2>
+            <h2 className="font-cursive text-[#B75151] text-5xl">O Entorno</h2>
             <p className="max-w-xl text-gray-700 text-lg">
               O Waru está estratégicamente situado numa área que oferece a
               tranquilidade do campo e a bela paisagem da represa ao mesmo tempo

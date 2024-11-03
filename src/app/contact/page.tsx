@@ -90,7 +90,7 @@ export default function Contact() {
               target="_blank"
               className={cn(
                 buttonVariants({ variant: "default" }),
-                "bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
+                "bg-[#B75151] hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
               )}
             >
               <img
@@ -120,7 +120,7 @@ export default function Contact() {
               target="_blank"
               className={cn(
                 buttonVariants({ variant: "default" }),
-                "bg-red-800 hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
+                "bg-[#B75151] hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
               )}
             >
               <img
