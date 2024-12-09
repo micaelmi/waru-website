@@ -160,6 +160,7 @@ export default function Home() {
         <TestimonialsCarousel />
       </div>
 
+      {/* ranch mobile */}
       <div className="flex flex-col justify-center items-center gap-16 md:hidden bg-gray-600">
         <img
           src="/ranch-1-mobile.png"
@@ -183,6 +184,7 @@ export default function Home() {
         </div>
       </div>
 
+      {/* ranch desktop */}
       <div className="md:flex flex-col justify-center items-center gap-20 hidden mx-4">
         <div className="flex flex-col items-center">
           <Image
@@ -217,8 +219,9 @@ export default function Home() {
         </div>
       </div>
 
+      {/* cards mobile */}
       <div className="flex flex-col justify-center items-center gap-6 md:hidden pt-20">
-        <div className="flex flex-col justify-start items-center shadow-gray-700 shadow-lg mx-4 rounded-[2rem]">
+        <div className="flex flex-col justify-start items-center mx-4 rounded-[2rem]">
           <Image
             src="/yoga.png"
             alt="Yoga"
@@ -234,13 +237,13 @@ export default function Home() {
             </p>
           </div>
         </div>
-        <div className="flex flex-col justify-start items-center bg-[#3D5770] shadow-gray-700 shadow-lg mx-4 -mt-16 p-4 pt-14 rounded-xl md:w-[48%]">
+        <div className="flex flex-col justify-start items-center bg-[#3D5770] mx-4 -mt-16 p-4 pt-14 rounded-xl md:w-[48%]">
           <p className="font-medium text-center text-lg text-white">
             Experimente a integração e corpo mente com a prática milenar do
             yoga.
           </p>
         </div>
-        <div className="flex flex-col justify-start items-center shadow-gray-700 shadow-lg">
+        <div className="flex flex-col justify-start items-center mt-12">
           <Image
             src="/dome-stars.png"
             alt="Domo sob as estrelas"
