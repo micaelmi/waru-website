@@ -21,7 +21,12 @@ export default function Contact() {
         <img
           src="/dome-4.png"
           alt="Domos do Waru"
-          className="w-full max-h-[50vh]"
+          className="lg:block hidden w-full max-h-[50vh]"
+        />
+        <img
+          src="/dome-4-mobile.png"
+          alt="Domos do Waru"
+          className="lg:hidden w-full max-h-[70vh]"
         />
       </div>
       <div className="flex lg:flex-row flex-col justify-center lg:justify-between items-center lg:items-stretch gap-8 lg:gap-16 mx-auto p-8 lg:p-16s max-w-screen-xl">
@@ -63,9 +68,9 @@ export default function Contact() {
           </p>
         </div>
       </div>
-      <div className="flex flex-col justify-center items-center lg:items-start gap-8 bg-white mx-4 xl:mx-auto mb-20 p-10 rounded-3xl max-w-screen-xl">
+      <div className="flex flex-col justify-center items-center lg:items-start gap-8 bg-white lg:mx-4 xl:mx-auto mb-20 lg:p-10 pt-10 lg:rounded-3xl max-w-screen-xl">
         <h2 className="font-cursive text-5xl text-red-600">Acomodações</h2>
-        <p className="max-w-[572px] lg:max-w-full font-medium text-lg text-zinc-600">
+        <p className="px-12 lg:px-0 max-w-[572px] lg:max-w-full font-medium text-lg text-zinc-600">
           Oferecemos duas acomodações exclusivas, cada uma projetada para
           proporcionar conforto e tranquilidade em meio à natureza.
         </p>
@@ -77,9 +82,21 @@ export default function Contact() {
               width={572}
               height={322}
               priority={true}
+              className="lg:block hidden"
             />
-            <p className="text-3xl text-red-700">Domo 1</p>
-            <p className="max-w-[572px] text-xl text-zinc-600">
+            <Image
+              src="/bed-dome-1-flat.png"
+              alt="Cama domo 1"
+              width={572}
+              height={322}
+              priority={true}
+              className="lg:hidden"
+            />
+            <p className="z-10 lg:hidden -mt-20 ml-8 text-3xl text-white">
+              Domo 1
+            </p>
+            <p className="lg:block hidden text-3xl text-red-700">Domo 1</p>
+            <p className="mx-9 lg:mx-0 max-w-[572px] text-xl text-zinc-600">
               Equipado com uma cama de casal, ideal para casais que buscam um
               refúgio romântico e sereno. Desfrute de uma estadia única e
               personalizada, onde cada detalhe foi pensado para garantir seu
@@ -90,7 +107,7 @@ export default function Contact() {
               target="_blank"
               className={cn(
                 buttonVariants({ variant: "default" }),
-                "bg-[#B75151] hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
+                "bg-[#B75151] hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center self-center lg:self-auto"
               )}
             >
               <img
@@ -105,12 +122,25 @@ export default function Contact() {
             <Image
               src="/bed-dome-2.png"
               alt="Cama domo 2"
-              width={549}
+              width={572}
               height={322}
               priority={true}
+              className="lg:block hidden"
             />
-            <p className="text-3xl text-red-700">Domo 2</p>
-            <p className="max-w-[549px] text-xl text-zinc-600">
+            <Image
+              src="/bed-dome-2-flat.png"
+              alt="Cama domo 2"
+              width={572}
+              height={322}
+              priority={true}
+              className="lg:hidden mt-12"
+            />
+            <p className="z-10 lg:hidden -mt-20 mb-10 text-3xl text-white">
+              Domo 2
+            </p>
+            <p className="lg:block hidden text-3xl text-red-700">Domo 2</p>
+
+            <p className="mx-9 lg:mx-0 max-w-[549px] text-xl text-zinc-600">
               Versátil e espaçoso, possui duas camas de solteiro que podem ser
               unidas para formar uma cama de casal, além de uma caminha
               adicional, acomodando confortavelmente até três pessoas.
@@ -120,7 +150,7 @@ export default function Contact() {
               target="_blank"
               className={cn(
                 buttonVariants({ variant: "default" }),
-                "bg-[#B75151] hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center"
+                "bg-[#B75151] hover:bg-red-900 w-fit font-semibold text-zinc-50 uppercase flex gap-2 justify-center items-center self-center lg:self-auto mb-16 lg:mb-0"
               )}
             >
               <img

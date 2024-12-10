@@ -377,8 +377,8 @@ export default function Accommodations() {
           </div>
           <div className="flex flex-col gap-8">
             <Image
-              src="/bed-dome-1.png"
-              alt="Cama domo 1"
+              src="/bed-dome-2.png"
+              alt="Cama domo 2"
               width={572}
               height={322}
               priority={true}

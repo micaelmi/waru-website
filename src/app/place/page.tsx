@@ -11,24 +11,30 @@ export const metadata: Metadata = {
 
 export default function Place() {
   return (
-    <main className="max-w-full">
+    <main className="bg-slate-700 lg:bg-white max-w-full">
       <Menu />
       <div>
         <img
           src="/place.png"
           alt="Ambiente do Waru"
-          className="w-full max-h-[50vh]"
+          className="lg:block hidden w-full max-h-[50vh]"
+        />
+        <img
+          src="/place-mobile.png"
+          alt="Ambiente do Waru"
+          className="lg:hidden w-full max-h-[80vh]"
         />
       </div>
-      <div className="flex lg:flex-row flex-col justify-center items-center gap-8 mx-auto px-4 py-16 max-w-screen-lg">
+      <div className="flex lg:flex-row flex-col justify-center items-center gap-8 bg-[#516570] lg:bg-white mx-auto px-4 py-16 max-w-screen-lg">
         <Image
           src="/logo-edge.svg"
           alt="Logo Waru"
           width={146}
           height={145}
           priority={true}
+          className="lg:block hidden"
         />
-        <p className="text-lg text-zinc-600">
+        <p className="px-10 lg:px-0 text-lg text-white lg:text-zinc-600">
           Aprecie o charme das coisas simples do campo, como desfrutar de uma
           rede para deitar e relaxar, um espaço aconchegante para fogueira,
           perfeito para noites sob as estrelas, tomar um café da manhã no
@@ -36,15 +42,32 @@ export default function Place() {
           represa.
         </p>
       </div>
-      <div className="flex flex-col justify-center items-center gap-8 lg:gap-16 bg-slate-700 p-8 lg:p-16 pb-32 w-full">
+      <div className="flex flex-col justify-center items-center gap-8 lg:gap-16 bg-slate-700 py-8 lg:p-16 pb-32 w-full">
         <Image
           src="/ranch-lg.png"
           alt="Rancho por fora"
           width={1307}
           height={571}
           priority={true}
+          className="lg:block hidden"
         />
-        <div className="flex flex-wrap justify-center gap-8">
+        <Image
+          src="/ranch-mobile.png"
+          alt="Rancho por fora"
+          width={392}
+          height={213}
+          priority={true}
+          className="lg:hidden w-full"
+        />
+        <Image
+          src="/ranch-inside-mobile.png"
+          alt="Rancho por dentro"
+          width={392}
+          height={226}
+          priority={true}
+          className="lg:hidden w-full"
+        />
+        <div className="lg:flex flex-wrap justify-center gap-8 hidden">
           <Image
             src="/ranch-inside.png"
             alt="Rancho por dentro"
@@ -52,6 +75,7 @@ export default function Place() {
             height={365}
             priority={true}
           />
+
           <Image
             src="/chickens.png"
             alt="Galinhas"
@@ -61,7 +85,7 @@ export default function Place() {
           />
         </div>
       </div>
-      <div className="relative z-10 flex lg:flex-row flex-col-reverse justify-center items-center gap-12 bg-[#C0B4A1] mx-auto -mt-20 p-8 lg:p-16 rounded-3xl max-w-screen-xl">
+      <div className="relative z-10 flex xl:flex-row flex-col-reverse justify-center items-center gap-12 bg-[#C0B4A1] mx-4 lg:mx-auto -mt-20 p-8 lg:p-16 rounded-3xl max-w-screen-xl">
         <Image
           src="/ranch-2.png"
           alt="Rancho iluminado"
@@ -89,12 +113,14 @@ export default function Place() {
         width={1441}
         height={706}
         priority={true}
-        className="-mt-20 w-screen"
+        className="-mt-10 lg:-mt-20 w-screen"
       />
       <div className="bg-slate-600">
         <div className="flex lg:flex-row flex-col justify-center gap-16 mx-auto p-8 lg:p-16 max-w-screen-xl">
           <div>
-            <h2 className="font-cursive text-5xl text-lime-500">O Local</h2>
+            <h2 className="my-6 lg:my-0 font-cursive text-5xl text-lime-500">
+              O Local
+            </h2>
             <p className="text-lg text-white">
               Waru é o sítio onde moramos desde 2011. Um lugar construído com
               muita dedicação e significado e onde nossos filhos tiveram a
