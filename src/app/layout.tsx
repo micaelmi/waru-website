@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     siteName: "Waru Piracaia",
     images: [
       {
-        url: "https://warupiracaia.com.br/og-image.jpg",
+        url: "https://warupiracaia.com.br/open-graph.png",
         width: 1200,
         height: 630,
         alt: "Imagem de Waru Piracaia",
@@ -49,7 +49,10 @@ export const metadata: Metadata = {
     title: "Waru Piracaia",
     description:
       "Descubra um Refúgio de Tranquilidade e Conexão com a Natureza",
-    images: ["https://warupiracaia.com.br/twitter-image.jpg"],
+    images: [
+      "https://warupiracaia.com.br/twitter-1200x628.png",
+      "https://warupiracaia.com.br/twitter-120x120.png",
+    ],
   },
   icons: {
     icon: "/favicon.ico",
