@@ -14,7 +14,7 @@ export function IconCard({
   label: string;
 }) {
   return (
-    <div className="flex flex-col items-center justify-between w-32 gap-2 my-4">
+    <div className="flex flex-col justify-between items-center gap-2 my-4 w-32">
       <Image
         src={src}
         alt={alt}
@@ -22,7 +22,7 @@ export function IconCard({
         height={height}
         priority={true}
       />
-      <p className="font-semibold">{label}</p>
+      <p className="font-semibold text-[#CE574E]">{label}</p>
     </div>
   );
 }
